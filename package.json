@@ -4,7 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "pretest": "echo \"Running pre-test operations...\"",
     "test": "mocha",
+    "posttest": "echo \"Running post-test operations...\"",
+    "prebuild": "echo \"Setup before the actual build...\"",
+    "build": "webpack",
+    "postbuild": "echo \"Cleanup after the build...\"",
     "coverage": "c8 npm test"
   },
   "repository": {
