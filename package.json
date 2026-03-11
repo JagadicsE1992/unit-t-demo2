@@ -1,0 +1,31 @@
+{
+  "name": "unit-t-demo2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha",
+    "coverage": "c8 npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JagadicsE1992/unit-t-demo2.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JagadicsE1992/unit-t-demo2/issues"
+  },
+  "homepage": "https://github.com/JagadicsE1992/unit-t-demo2#readme",
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.32.0"
+  },
+  "dependencies": {
+    "c8": "^11.0.0",
+    "chai": "^4.5.0",
+    "mocha": "^11.7.5",
+    "mochawesome": "^7.1.4"
+  }
+}
